@@ -5,6 +5,6 @@
 
 ## Plans 
 
-- [Sample selection and input catalog](Plans for the Batch legacyhalos Run)
+- [Sample selection and input catalog](wiki/Sample-and-Input-Catalog)
 
 
