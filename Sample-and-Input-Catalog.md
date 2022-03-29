@@ -1,4 +1,5 @@
-## Plans for the Batch `Legacyhalos` Run
+## Sample Selection Strategy and Design the Input Catalog
+
 
 - Updated: 2022-03-29
 
