@@ -63,9 +63,8 @@
 - Photo-z catalog contains a small number of columns:
 	- For photo-z, there are the mean and median values; the standard deviation; the lower/upper 1 & 2 sigma bounds; available spec-z and their surveys; flag to indicate whether the object was in the training set.
 
-- [ ] Need to understand the selection of photo-z targets. 
-	- Only a fraction of objects from one `sweep` has photo-z; it makes sense to get rid of the stars and junks, but don't know what exactly are the criteria now.
-	- Also, some of the photo-z catalog has no useful photo-z at all; needs to know what happened. 
+- Photo-z catalogs are row-by-row matched to the sweep catalogs
+	- The basic quality cut is `NOBS_G,R,Z>1 AND FLUX_IVAR_G,R,Z>0 AND TYPE!='DUP'`
 
 ### Update `legacyhalos` Code Base 
 
