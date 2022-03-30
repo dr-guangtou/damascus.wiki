@@ -6,5 +6,6 @@
 ## Plans 
 
 - [Sample selection and input catalog](wiki/Sample-and-Input-Catalog)
+    - [DECaLS and COSMOS2020 catalogs](wiki/DECaLS-COSMOS-Catalog)
 
 
